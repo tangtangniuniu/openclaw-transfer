@@ -1,0 +1,7 @@
+# Build artefacts / state we never want committed.
+*.log
+*.pid
+*.bak
+*.swp
+.DS_Store
+node_modules/
